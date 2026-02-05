@@ -1,0 +1,1 @@
+// Deprecated: Use src/components/Footer.js

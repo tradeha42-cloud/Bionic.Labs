@@ -1,0 +1,1 @@
+// Deprecated: Use src/components/Testimonials.js
